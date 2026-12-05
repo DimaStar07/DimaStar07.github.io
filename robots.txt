@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /poehali/
+Disallow: /
+
+Sitemap: https://dimastar07.github.io/poehali/sitemap.xml
